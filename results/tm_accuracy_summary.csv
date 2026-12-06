@@ -1,0 +1,5 @@
+noise,n_curves,boltz_qc_fail_rate,boltz_bias,boltz_sd,deriv_bias,deriv_sd_robust,deriv_gross_error_rate,boltz_gross_error_rate_among_passed
+0.005,1000.0,0.0,-0.268,0.139,-0.205,0.31,0.0,0.0
+0.01,1000.0,0.0,-0.262,0.225,-0.222,0.622,0.001,0.0
+0.02,1000.0,0.0,-0.234,0.419,-0.234,1.003,0.011,0.0
+0.03,1000.0,0.395,-0.312,0.528,-0.274,1.355,0.048,0.0
